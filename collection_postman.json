@@ -69,5 +69,11 @@
       },
       "response": []
     }
+  ],
+  "variable": [
+    {
+      "key": "job_id",
+      "value": ""
+    }
   ]
 }
