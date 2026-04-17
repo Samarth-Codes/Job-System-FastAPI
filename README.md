@@ -15,7 +15,7 @@ A FastAPI backend that handles asynchronous job processing with status tracking 
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/fastapi-background-job-system.git
+git clone https://github.com/yourusername/Job-System-FastAPI.git
 cd job-processing-system
 ```
 
